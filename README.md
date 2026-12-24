@@ -2,7 +2,7 @@
 [![Release](https://img.shields.io/github/v/release/dturovskiy/bear_data_export_bundle)](https://github.com/dturovskiy/bear_data_export_bundle/releases/latest)
 [![License](https://img.shields.io/github/license/dturovskiy/bear_data_export_bundle)](https://github.com/dturovskiy/bear_data_export_bundle/blob/main/LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/dturovskiy/bear_data_export_bundle/total)](https://github.com/dturovskiy/bear_data_export_bundle/releases)
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 
 # Binance OHLCV CSV Exporter (Spot)
 
@@ -23,6 +23,8 @@ A lightweight Python CLI tool that exports historical OHLCV (Open, High, Low, Cl
 
 ## Quick Start
 
+Requires **Python 3.11 or newer**. If your virtual environment uses an older Python, create a new one with a supported interpreter before upgrading. For tests, see [Contributing](CONTRIBUTING.md).
+
 ### Linux / macOS
 
 ```bash
@@ -42,7 +44,7 @@ A lightweight Python CLI tool that exports historical OHLCV (Open, High, Low, Cl
 ```bash
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ## Usage
