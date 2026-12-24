@@ -4,12 +4,15 @@ Thanks for your interest in contributing! Here's how to get started.
 
 ## Local setup
 
+Use Python 3.11 or newer.
+
 ```bash
 git clone https://github.com/your-username/bear_data_export_bundle.git
 cd bear_data_export_bundle
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+python -m pip install -r requirements-dev.txt
+python -m pytest tests/ -v
 ```
 
 ## Code style
